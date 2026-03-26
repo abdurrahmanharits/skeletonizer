@@ -1,4 +1,0 @@
-geopandas
-shapely
-scipy
-numpy
